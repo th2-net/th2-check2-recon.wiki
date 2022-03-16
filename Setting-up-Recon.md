@@ -26,7 +26,7 @@ In order to get those, you must use CommonFactory object. Please refer to `th2-c
   "rules_package_path": "my_rules"
 }
 ```
-While explaining this config in detail, we will focus on Recon and skip the rules for now. Detailed explanation about rules can be found on next pages of this wiki. Please note that despite some of the values presentable as integers, every value of the key must be string.
+While explaining this config in detail, we will focus on Recon and skip the rules for now. Detailed explanation about rules can be found on next pages of this wiki. Please note that despite some of the values presentable as integers, every value of the key must be a string.
 * `capacity` - maximum size of EVERY group within cache. This is not a cumulative value.
 * `event_batch_max_size` - every event is packed in batches, which are sent when number of events within reaches this number. Thus, large numbers may lead to increased memory consumption.
 * `event_batch_send_interval` - when this time since creation of batch expires, batch will be send without regard to its size.
